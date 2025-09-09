@@ -1,0 +1,50 @@
+{
+    "name": "thinkerlab/laravel-workflow-engine",
+    "description": "Enterprise-grade workflow engine for Laravel applications",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "workflow",
+        "automation",
+        "bpm",
+        "process"
+    ],
+    "authors": [
+        {
+            "name": "Christian López",
+            "email": "christian@thinkerlab.mx"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "laravel/framework": "^10.0|^11.0",
+        "symfony/expression-language": "^6.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0",
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Thinkerlab\\WorkflowEngine\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Thinkerlab\\WorkflowEngine\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Thinkerlab\\WorkflowEngine\\WorkflowServiceProvider"
+            ],
+            "aliases": {
+                "WorkflowEngine": "Thinkerlab\\WorkflowEngine\\Facades\\WorkflowEngineFacade"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
