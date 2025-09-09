@@ -4,11 +4,36 @@ Enterprise-grade workflow engine for Laravel applications.
 
 ## Installation
 
-Install the package via Composer:
+**Option 1: Install from GitHub (Development)**
+
+Add the repository to your `composer.json`:
+
+```json
+{
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/chrom13/thinkerlab-workflow-engine.git"
+        }
+    ],
+    "require": {
+        "thinkerlab/laravel-workflow-engine": "dev-main"
+    }
+}
+```
+
+Then run:
+```bash
+composer install
+```
+
+**Option 2: Direct installation**
 
 ```bash
-composer require thinkerlab/laravel-workflow-engine
+composer require thinkerlab/laravel-workflow-engine:dev-main --prefer-source
 ```
+
+> **Note**: This package is currently in development. For production use, wait for a stable release on Packagist.
 
 ## Publish and run migrations:
 
